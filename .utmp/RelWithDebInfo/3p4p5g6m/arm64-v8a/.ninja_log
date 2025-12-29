@@ -1,0 +1,12 @@
+# ninja log v5
+54	834	7792085953407616	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	e84d97f22faff836
+835	1423	7792085959106231	D:/Unity Projects/City Car Racing Game/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/3p4p5g6m/obj/arm64-v8a/libswappywrapper.so	701fee101722ffbf
+26	2403	7792085969322986	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	ec2ca2dbf5fb419d
+33	2426	7792085969622156	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	ed507eed97325b2f
+14	2467	7792085969950088	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	432c02c92c5acb5a
+47	2470	7792085969995398	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	433779c23eda2488
+8	2493	7792085970338051	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	bbffab7824b29f0c
+20	2921	7792085974602985	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	f76e47f2e7ea9cb7
+40	2936	7792085974754150	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	d8e5d714cef7a845
+1	3113	7792085976513639	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	6e8d8643df98ceb8
+3114	3287	7792085978302733	D:/Unity Projects/City Car Racing Game/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/3p4p5g6m/obj/arm64-v8a/libgame.so	46fa01fd3cfaef48
